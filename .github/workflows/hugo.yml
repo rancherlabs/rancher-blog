@@ -1,5 +1,5 @@
 # Builds the blog with Hugo and publishes it to GitHub Pages on every push to main.
-# Pages serves it at opensource.suse.com/rancher-blog/. Links are relative (relativeURLs in hugo.toml),
+# Pages serves it at rancherlabs.github.io/rancher-blog/. Links are relative (relativeURLs in hugo.toml),
 # so CloudFront can serve the same files at rancher.com/blog/* with origin path /rancher-blog.
 name: Deploy blog to GitHub Pages
 
