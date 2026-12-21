@@ -4,7 +4,7 @@ locale = "en-US"
 enableRobotsTXT = true
 # root sitemap.xml is outside /blog/, so CloudFront never serves it: layouts/index.blogsitemap.xml writes /blog/sitemap.xml instead
 disableKinds = ["sitemap"]
-# relative links so the same build works on rancher.com/blog and on the Pages origin (opensource.suse.com/rancher-blog)
+# relative links so the same build works on rancher.com/blog and on the Pages origin (rancherlabs.github.io/rancher-blog)
 relativeURLs = true
 capitalizeListTitles = false
 removePathAccents = true

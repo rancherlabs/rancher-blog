@@ -4,7 +4,7 @@ Usage:
   python3 tools/check_redirects.py redirect-map.csv                 # after cutover: follow each old_url
   python3 tools/check_redirects.py redirect-map.csv --origin URL    # before cutover: fetch each migrated post
                                                                      # on the Pages origin, e.g.
-                                                                     # https://opensource.suse.com/rancher-blog
+                                                                     # https://rancherlabs.github.io/rancher-blog
 Writes redirect-check.csv next to the map and prints a summary. Exit code 1 if anything fails.
 """
 import argparse, csv, os, sys, urllib.error, urllib.request

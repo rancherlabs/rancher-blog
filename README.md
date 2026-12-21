@@ -41,7 +41,7 @@ Open a pull request against `main`. Merging publishes the post.
 
 ## Publishing
 
-`.github/workflows/hugo.yml` builds the site on every push to `main` and deploys it to GitHub Pages at https://opensource.suse.com/rancher-blog/blog/. Links are relative, so the same build is served on https://www.rancher.com/blog/ through CloudFront.
+`.github/workflows/hugo.yml` builds the site on every push to `main` and deploys it to GitHub Pages at https://rancherlabs.github.io/rancher-blog/blog/. Links are relative, so the same build is served on https://www.rancher.com/blog/ through CloudFront.
 
 ## Redirects
 
@@ -49,7 +49,7 @@ Open a pull request against `main`. Merging publishes the post.
 
 To archive another post, set `draft: true` on it, add its slug and target to `redirects-kvs.json` (or regenerate it with `tools/make_redirects.py` from the redirect map), run `node cloudfront/test.mjs`, and reload the KeyValueStore.
 
-To check every old URL after a change to the redirects, run `python3 tools/check_redirects.py <redirect-map.csv>`. Before the CloudFront switch, add `--origin https://opensource.suse.com/rancher-blog` to check the posts on the Pages origin instead.
+To check every old URL after a change to the redirects, run `python3 tools/check_redirects.py <redirect-map.csv>`. Before the CloudFront switch, add `--origin https://rancherlabs.github.io/rancher-blog` to check the posts on the Pages origin instead.
 
 ## Analytics and consent
 
